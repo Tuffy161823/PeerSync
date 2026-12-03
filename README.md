@@ -2,7 +2,7 @@
 
 **Campus Peer Study Group & Exam Prep Circle Finder**
 
-PeerSync is a modern, premium web interface designed to connect university students with peer study groups and exam prep circles. This project was developed as a **CA2 Evaluation Project** for the **CSE326 - Internet Programming** course. 
+PeerSync is a modern, premium web interface designed to connect university students with peer study groups and exam prep circles.
 
 Designed with a sleek, "Notion-meets-Apple" aesthetic, this project demonstrates advanced web design principles, responsive layouts, and interactive UI states—built **entirely without JavaScript or external CSS frameworks**.
 
@@ -54,10 +54,10 @@ Because this project uses vanilla HTML and CSS, there are no dependencies, build
 This project is configured to be easily hosted on **GitHub Pages**. 
 *(Once you deploy to GitHub Pages, add your live link here: ``)*
 
-## 👨‍💻 Team Members
+## 👨‍💻 Contributors
 
-* **[Pritam]** - Registration No: [Your Reg No] - Section: [Your Section]
-* **[Jagriti]** - Registration No: [Their Reg No] - Section: [Their Section]
-* **[Vanshika]** - Registration No: [Their Reg No] - Section: [Their Section]
+* **[Pritam]** 
+* **[Jagriti]**
+* **[Vanshika]**
 
 ---
